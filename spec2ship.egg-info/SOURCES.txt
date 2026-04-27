@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+spec2ship/__init__.py
+spec2ship/main.py
+spec2ship/nodes.py
+spec2ship/state.py
+spec2ship/tools.py
+spec2ship/workflow.py
+spec2ship.egg-info/PKG-INFO
+spec2ship.egg-info/SOURCES.txt
+spec2ship.egg-info/dependency_links.txt
+spec2ship.egg-info/entry_points.txt
+spec2ship.egg-info/requires.txt
+spec2ship.egg-info/top_level.txt

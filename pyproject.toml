@@ -1,0 +1,23 @@
+[project]
+name = "spec2ship"
+version = "0.1.0"
+description = "Requirement-driven local engineering agent scaffold"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "langgraph>=0.2.0",
+  "langchain>=0.2.0",
+  "pydantic>=2.7.0",
+  "pyyaml>=6.0.1",
+  "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+spec2ship = "spec2ship.main:run"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["spec2ship"]

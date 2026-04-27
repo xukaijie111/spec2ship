@@ -1,0 +1,2 @@
+[console_scripts]
+spec2ship = spec2ship.main:run
